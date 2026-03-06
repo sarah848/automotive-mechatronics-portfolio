@@ -1,2 +1,8 @@
 # automotive-mechatronics-portfolio
-A collection of motorsport and automotive systems engineering projects demonstrating telemetry pipelines, sensor integration, embedded control systems, and end-to-end systems integration using Tinkercad, Wokwi, and physical hardware.
+This repository documents my hands-on projects in embedded systems, telemetry, sensor integration, and automotive electronics, with a focus on systems engineering and motorsport-style data systems.
+The goal of these projects is to develop practical skills in:
+-Embedded firmware development
+-Sensor integration and instrumentation
+-Timing and event detection systems
+-Telemetry and data logging
+-Data validation and analysis
